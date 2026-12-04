@@ -166,7 +166,7 @@ export function BookingsTable({
                 <td>
                   <StatusBadge status={b.paymentStatus} />
                 </td>
-                <td>
+                <td className={styles.amountCell}>
                   <span className={styles.amount} data-direction={b.direction}>
                     {b.direction === 'give' ? <ArrowUpRightCircleIcon /> : <ArrowDownLeftCircleIcon />}
                     <span>₹ {b.amount}</span>

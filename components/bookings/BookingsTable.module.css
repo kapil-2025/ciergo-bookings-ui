@@ -71,6 +71,8 @@
 
 .table tbody td > * {
   vertical-align: middle;
+  position: relative;
+  top: 0.4px;
 }
 
 .table tbody tr:last-child td {
@@ -79,11 +81,16 @@
 }
 
 .table tbody tr[data-highlighted] td {
+  position: relative;
+  z-index: 1;
   background: #fffdef;
+  /* the highlighted row is 1px taller in the design: its divider sits one pixel lower */
+  border-bottom-color: #fffdef;
+  box-shadow: 0 1px 0 var(--c-border);
 }
 
 .table tbody tr[data-highlighted] td:first-child {
-  box-shadow: inset 5px 0 0 #fedb6b;
+  box-shadow: inset 5px 0 0 #fedb6b, 0 1px 0 var(--c-border);
 }
 
 .table tbody tr:hover td {
@@ -100,6 +107,10 @@
 
 .bookingId {
   font-weight: 500;
+}
+
+.table:not([data-selectable]) tbody .idCol {
+  padding-left: 1px;
 }
 
 /* Selection mode: checkbox + id are left aligned */
@@ -153,6 +164,11 @@
   padding: 0 12.26px;
   border-radius: 14px;
   background: rgba(242, 228, 255, 0.6);
+}
+
+.amountCell {
+  text-align: left !important;
+  padding-left: 27.25px !important;
 }
 
 .amount {
