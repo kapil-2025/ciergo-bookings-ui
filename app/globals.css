@@ -1,0 +1,72 @@
+/* Design tokens taken from the Figma file (Finance › Bookings). */
+:root {
+  --c-purple: #7135ad;
+  --c-text: #020202;
+  --c-text-2: #414141;
+  --c-muted: #818181;
+  --c-placeholder: #9ca3af;
+  --c-border: #e2e1e1;
+  --c-bg: #f9f9f9;
+  --c-surface: #ffffff;
+  --c-red: #eb382b;
+  --c-green: #4ca640;
+  --c-blue: #006fe7;
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --font-sans: var(--font-poppins, 'Poppins'), system-ui, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--c-text);
+  background: var(--c-bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+  margin: 0;
+}
+
+button {
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+svg {
+  display: block;
+  flex-shrink: 0;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}

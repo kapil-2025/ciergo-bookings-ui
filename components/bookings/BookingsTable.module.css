@@ -1,0 +1,288 @@
+.wrapper {
+  margin: 24px 24px 0;
+  border: 1px solid var(--c-border);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+/* ---------- Header ---------- */
+.table thead th {
+  height: 55px;
+  padding: 0;
+  background: #fbfbfb;
+  border-bottom: 1px solid var(--c-border);
+  font-weight: 500;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.thCell {
+  display: flex;
+  justify-content: center;
+}
+
+.th {
+  display: inline-flex;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  letter-spacing: 0.6px;
+  color: var(--c-muted);
+  white-space: nowrap;
+}
+
+.thIcon {
+  margin-left: 10px;
+  color: var(--c-muted);
+}
+
+.thIconLeft {
+  margin-right: 9.5px;
+  color: var(--c-muted);
+}
+
+.sort {
+  display: inline-flex;
+  gap: 2px;
+  margin-left: 10px;
+  color: var(--c-muted);
+}
+
+/* ---------- Body ---------- */
+.table tbody td {
+  height: 80px;
+  padding: 0;
+  border-bottom: 1px solid var(--c-border);
+  text-align: center;
+  vertical-align: middle;
+  color: var(--c-text);
+  background: var(--c-surface);
+}
+
+.table tbody td > * {
+  vertical-align: middle;
+}
+
+.table tbody tr:last-child td {
+  height: 79px;
+  border-bottom: 0;
+}
+
+.table tbody tr[data-highlighted] td {
+  background: #fffdef;
+}
+
+.table tbody tr[data-highlighted] td:first-child {
+  box-shadow: inset 5px 0 0 #fedb6b;
+}
+
+.table tbody tr:hover td {
+  background: #fdfcff;
+}
+
+.table tbody tr[data-highlighted]:hover td {
+  background: #fffbe0;
+}
+
+.table tbody td:last-child {
+  padding-left: 3.4px;
+}
+
+.bookingId {
+  font-weight: 500;
+}
+
+/* Selection mode: checkbox + id are left aligned */
+.table[data-selectable] .idCol {
+  text-align: left;
+  padding-left: 24px;
+}
+
+.selectCell {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.dates {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  text-align: left;
+}
+
+.muted {
+  color: var(--c-muted);
+}
+
+.service {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.serviceIcon {
+  display: flex;
+  margin-top: 2.2px;
+  align-items: center;
+  height: 15px;
+  color: var(--c-purple);
+}
+
+.serviceLabel {
+  margin-top: 1.4px;
+}
+
+.packageChip {
+  display: inline-flex;
+  align-items: center;
+  height: 28px;
+  padding: 0 12.26px;
+  border-radius: 14px;
+  background: rgba(242, 228, 255, 0.6);
+}
+
+.amount {
+  display: inline-flex;
+  align-items: center;
+  gap: 9.86px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.amount[data-direction='give'] {
+  color: var(--c-red);
+}
+
+.amount[data-direction='get'] {
+  color: var(--c-green);
+}
+
+/* Voucher split button */
+.voucher {
+  display: inline-flex;
+  height: 34px;
+  border: 1px solid var(--c-border);
+  border-radius: 8px;
+  background: var(--c-surface);
+  overflow: hidden;
+}
+
+.voucherMain,
+.voucherMore {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.voucherMain {
+  width: 37px;
+  border-right: 1px solid var(--c-border);
+  color: var(--c-purple);
+}
+
+.voucherMore {
+  width: 36px;
+  color: var(--c-muted);
+}
+
+.voucherMain:hover,
+.voucherMore:hover {
+  background: #f7f3fb;
+}
+
+/* Tasks */
+.taskBox {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 34px;
+  border: 1px solid var(--c-border);
+  border-radius: 8px;
+  background: var(--c-surface);
+}
+
+.taskIcon {
+  color: #854d0e;
+}
+
+.plusIcon {
+  color: var(--c-placeholder);
+}
+
+.taskBadge {
+  position: absolute;
+  left: 24px;
+  top: -9.5px;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--c-surface);
+  border: 0.5px solid var(--c-border);
+  box-shadow: var(--shadow-card);
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 15px;
+  color: var(--c-purple);
+}
+
+/* Row actions */
+.actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.payButton,
+.moreButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 34px;
+  border: 1px solid var(--c-border);
+  border-radius: 8px;
+  background: var(--c-surface);
+  color: var(--c-text-2);
+  font-weight: 500;
+}
+
+.payButton {
+  width: 41px;
+}
+
+.moreButton {
+  width: 38px;
+  gap: 3px;
+}
+
+.moreButton i {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: var(--c-text-2);
+}
+
+.payButton:hover,
+.moreButton:hover,
+.taskBox:hover {
+  background: #fafafa;
+  border-color: #d4d3d3;
+}

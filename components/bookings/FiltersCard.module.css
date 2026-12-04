@@ -1,0 +1,64 @@
+.card {
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+  margin-top: 24px;
+  height: 121px;
+  padding: 23.9px 24px 24px;
+  border-radius: 16px;
+  background: var(--c-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8.1px;
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: var(--c-text-2);
+}
+
+.select {
+  width: 260px;
+}
+
+.search {
+  width: 352px;
+  margin-left: 27px;
+  padding: 0 16.92px 0 15px;
+  background: #fbfbfb;
+}
+
+.searchInput {
+  flex: 1;
+}
+
+.searchIcon {
+  color: var(--c-muted);
+}
+
+.refresh {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  border: 1px solid var(--c-border);
+  border-radius: 12px;
+  background: var(--c-surface);
+  color: var(--c-muted);
+}
+
+.refresh:hover {
+  background: #fafafa;
+}
+
+.refresh:active svg {
+  transform: rotate(-90deg);
+  transition: transform 0.2s ease;
+}

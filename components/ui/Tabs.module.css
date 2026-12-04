@@ -1,0 +1,36 @@
+.tabs {
+  display: flex;
+  gap: 2px;
+  height: 100%;
+}
+
+.tab {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  height: 100%;
+  padding: 17.9px 31.4px 0;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: var(--c-muted);
+  transition: color 0.12s ease;
+}
+
+.tab:hover {
+  color: var(--c-text-2);
+}
+
+.tab[aria-selected='true'] {
+  color: var(--c-purple);
+}
+
+.tab[aria-selected='true']::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  background: var(--c-purple);
+}

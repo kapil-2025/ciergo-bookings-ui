@@ -1,0 +1,49 @@
+.group {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.option {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.circle {
+  position: relative;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 1px solid var(--c-border);
+  background: var(--c-surface);
+  transition: border-color 0.12s ease, background 0.12s ease;
+}
+
+.circle[data-checked] {
+  border-color: var(--c-purple);
+  background: var(--c-purple);
+}
+
+.circle[data-checked]::after {
+  content: '';
+  position: absolute;
+  left: 4px;
+  top: 4px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.option:focus-within .circle {
+  box-shadow: 0 0 0 3px rgba(113, 53, 173, 0.15);
+}
+
+.label {
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0.003em;
+  color: var(--c-text-2);
+}

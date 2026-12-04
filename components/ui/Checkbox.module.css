@@ -1,0 +1,41 @@
+.root {
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+  user-select: none;
+}
+
+.box {
+  position: relative;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  border-radius: 6px;
+  background: var(--c-surface);
+  border: 1.5px solid var(--c-border);
+  transition: background 0.12s ease, border-color 0.12s ease;
+}
+
+.box svg {
+  position: absolute;
+  inset: -1px;
+}
+
+.box[data-checked][data-variant='solid'] {
+  background: var(--c-purple);
+  border: 1px solid var(--c-purple);
+  color: #fff;
+}
+
+.box[data-checked][data-variant='outline'] {
+  border: 1px solid var(--c-purple);
+  color: var(--c-purple);
+}
+
+.root:focus-within .box {
+  box-shadow: 0 0 0 3px rgba(113, 53, 173, 0.15);
+}
+
+.root:hover .box:not([data-checked]) {
+  border-color: #c9c9c9;
+}

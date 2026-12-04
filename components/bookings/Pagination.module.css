@@ -1,0 +1,81 @@
+.pagination {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 32px;
+  margin: 20px 24px 0;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--c-text-2);
+}
+
+.rows {
+  display: flex;
+  align-items: center;
+  gap: 8.83px;
+}
+
+.rowsSelect {
+  display: inline-flex;
+  align-items: center;
+  width: 65.73px;
+  height: 32px;
+  padding-left: 14.23px;
+  border: 1px solid var(--c-border);
+  border-radius: 8px;
+  background: var(--c-surface);
+  color: var(--c-text);
+}
+
+.rowsChevron {
+  margin-left: 13.52px;
+  color: var(--c-muted);
+}
+
+.summary {
+  position: absolute;
+  left: 746.5px;
+  top: 11.9px;
+}
+
+.pager {
+  display: flex;
+  align-items: center;
+  margin-top: -4px;
+}
+
+.pageNum {
+  font-weight: 500;
+}
+
+.pageSlash {
+  margin: 0 8.38px 0 8.04px;
+  font-size: 16px;
+  line-height: 23px;
+  letter-spacing: 0.004em;
+}
+
+.pageButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  margin-left: 8px;
+  border-radius: 8px;
+  background: var(--c-bg);
+  color: var(--c-muted);
+}
+
+.pageNum + .pageButton {
+  margin-left: 16.03px;
+}
+
+.pageButton:hover:not(:disabled) {
+  background: #f0eef3;
+}
+
+.pageButton:disabled {
+  cursor: default;
+}

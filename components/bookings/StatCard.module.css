@@ -1,0 +1,43 @@
+.card {
+  display: inline-flex;
+  align-items: center;
+  height: 45px;
+  padding: 0 16px;
+  border-radius: 16px;
+  background: var(--c-surface);
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--c-muted);
+}
+
+.label {
+  margin-left: 8px;
+  font-size: 14px;
+  padding-right: 0.85px; /* italic overhang, matches the Figma text box */
+  font-style: italic;
+  font-weight: 500;
+  line-height: 20px;
+  color: var(--c-muted);
+}
+
+.value {
+  margin-left: 16px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+.value[data-tone='positive'] {
+  color: var(--c-green);
+}
+
+.value[data-tone='negative'] {
+  color: var(--c-red);
+}

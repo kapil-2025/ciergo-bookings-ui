@@ -1,0 +1,15 @@
+.shell {
+  min-height: 100vh;
+  background: var(--c-bg);
+}
+
+.main {
+  margin-left: 200px;
+  padding: 32px 24px 16px;
+  min-width: 0;
+  transition: margin-left 0.2s ease;
+}
+
+.shell[data-collapsed] .main {
+  margin-left: 72px;
+}

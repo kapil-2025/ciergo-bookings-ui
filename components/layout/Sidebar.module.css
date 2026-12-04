@@ -1,0 +1,106 @@
+.sidebar {
+  position: fixed;
+  inset: 0 auto 0 0;
+  z-index: 20;
+  width: 200px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--c-surface);
+  box-shadow: var(--shadow-card);
+  transition: width 0.2s ease;
+}
+
+.header {
+  position: relative;
+  height: 66px;
+  flex-shrink: 0;
+  border-bottom: 1px solid #e9e9e9;
+}
+
+.logo {
+  position: absolute;
+  left: 16px;
+  top: 20px;
+  color: var(--c-purple);
+}
+
+.toggle {
+  position: absolute;
+  left: 167px;
+  top: 25px;
+  width: 16px;
+  height: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--c-muted);
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  padding-top: 29.72px;
+}
+
+.item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 20px;
+  padding-left: 29px;
+  text-align: left;
+  color: var(--c-muted);
+}
+
+.item:hover .label,
+.item:hover .icon {
+  color: var(--c-purple);
+}
+
+.icon {
+  width: 16px;
+  height: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 9px;
+  color: var(--c-muted);
+}
+
+.label {
+  font-size: 14px;
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+.chevron {
+  position: absolute;
+  left: 161.41px;
+  top: 5.87px;
+  color: var(--c-placeholder);
+}
+
+.footer {
+  margin-top: auto;
+  height: 64px;
+  border-top: 1px solid var(--c-border);
+  padding-top: 20.9px;
+}
+
+/* Collapsed state: icons only */
+.sidebar[data-collapsed] {
+  width: 72px;
+}
+
+.sidebar[data-collapsed] .label,
+.sidebar[data-collapsed] .chevron,
+.sidebar[data-collapsed] .logo {
+  display: none;
+}
+
+.sidebar[data-collapsed] .toggle {
+  left: 28px;
+}

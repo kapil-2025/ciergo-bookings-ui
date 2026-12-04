@@ -1,0 +1,257 @@
+.save {
+  width: 120px;
+  padding: 0;
+}
+
+.mt24 {
+  margin-top: 24px;
+}
+
+.mt28 {
+  margin-top: 28px;
+}
+
+/* ---------- Pay In: booking balances ---------- */
+.thisBooking {
+  margin-top: 17.9px;
+}
+
+.sectionLabel {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: var(--c-text-2);
+}
+
+.balanceRow {
+  display: flex;
+  gap: 8px;
+  margin-top: 10.1px;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  height: 32px;
+  padding: 0 10px;
+  border-radius: 10px;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--c-text-2);
+  white-space: pre;
+}
+
+.chip strong {
+  font-weight: 500;
+}
+
+.chip[data-tone='neutral'] {
+  background: #fffbe4;
+}
+
+.chip[data-tone='neutral'] strong {
+  color: var(--c-text);
+}
+
+.chip[data-tone='danger'] {
+  background: rgba(235, 56, 43, 0.07);
+}
+
+.chip[data-tone='danger'] strong {
+  color: var(--c-red);
+}
+
+.chip[data-tone='success'] {
+  background: rgba(76, 166, 64, 0.07);
+}
+
+.chip[data-tone='success'] strong {
+  color: var(--c-green);
+}
+
+.chipLow {
+  padding-top: 2px;
+}
+
+.chipRight {
+  margin-left: auto;
+}
+
+/* ---------- Pay In: settle from advance ---------- */
+.settle {
+  display: flex;
+  gap: 16px;
+  height: 78px;
+  margin-top: 24px;
+  padding: 18px 24px;
+  border-radius: 16px;
+  background: var(--c-bg);
+}
+
+.settleTitle,
+.settleText {
+  margin: 0;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.settleTitle {
+  margin-top: -0.1px;
+  font-weight: 500;
+  color: var(--c-text-2);
+}
+
+.settleText {
+  margin-top: 4px;
+  color: var(--c-muted);
+}
+
+/* ---------- Pay In: approvals ---------- */
+.approvals {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.approvalCard {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 200px;
+  height: 68px;
+  padding: 8.9px 15px 0;
+  border: 1px solid;
+  border-radius: 16px;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--c-text-2);
+}
+
+.approvalCard strong {
+  font-weight: 500;
+}
+
+.approvalCard[data-tone='orange'] {
+  background: rgba(255, 114, 59, 0.06);
+  border-color: #ff9615;
+}
+
+.approvalCard[data-tone='orange'] strong {
+  color: #f47a01;
+}
+
+.approvalCard[data-tone='blue'] {
+  background: rgba(0, 111, 231, 0.06);
+  border-color: var(--c-blue);
+}
+
+.approvalCard[data-tone='blue'] strong {
+  color: var(--c-blue);
+}
+
+.viewButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 7.98px;
+  width: 88px;
+  height: 36px;
+  margin-left: auto;
+  padding-left: 14.98px;
+  border: 1px solid #ccd0db;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  letter-spacing: 0.003em;
+  color: var(--c-text-2);
+}
+
+.viewButton:hover {
+  background: #fafafa;
+}
+
+.documents {
+  padding-bottom: 25.22px;
+}
+
+.attachWrap {
+  margin-top: 16px;
+}
+
+/* ---------- Pay Out ---------- */
+.totals {
+  display: flex;
+  align-items: center;
+  margin-top: 16px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: var(--c-text-2);
+  white-space: pre;
+}
+
+.totalChip {
+  display: inline-flex;
+  align-items: center;
+  height: 26px;
+  padding: 0 8.3px 0 8.18px;
+  border-radius: 12px;
+  background: var(--c-bg);
+}
+
+.totalLabel {
+  color: var(--c-muted);
+}
+
+.totalsSlash {
+  margin: 0 16.89px 0 16.4px;
+}
+
+.negative {
+  color: #dd1425;
+}
+
+.documentsLabel {
+  margin: 17.9px 0 0;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: var(--c-text);
+}
+
+.attachTight {
+  margin-top: 6.1px;
+}
+
+.notesField {
+  display: flex;
+  flex-direction: column;
+  gap: 4.1px;
+  margin-top: 18.12px;
+}
+
+.internalNotes {
+  display: inline-flex;
+  align-items: center;
+  width: 149px;
+  height: 36px;
+  margin-top: 16px;
+  padding-left: 15px;
+  border: 1px solid #ccd0db;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: var(--c-text-2);
+}
+
+.internalNotes:hover {
+  background: #fafafa;
+}
+
+.plus {
+  width: 10px;
+  margin-right: 8.37px;
+  color: var(--c-blue);
+}

@@ -1,0 +1,213 @@
+.topBar {
+  position: relative;
+  height: 50px;
+}
+
+/* Breadcrumb */
+.breadcrumb {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  margin-top: 0.1px;
+}
+
+.home {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--c-text-2);
+}
+
+.crumbGroup {
+  display: flex;
+  align-items: center;
+}
+
+.separator {
+  margin-left: 8px;
+  font-size: 16px;
+  line-height: 23px;
+  letter-spacing: 0.004em;
+  color: var(--c-text-2);
+}
+
+.crumb,
+.crumbActive {
+  margin-left: 8.31px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  letter-spacing: 0.003em;
+  color: var(--c-text-2);
+}
+
+.crumbActive {
+  color: var(--c-purple);
+}
+
+/* Command search */
+.search {
+  position: absolute;
+  left: 584.5px;
+  top: 0;
+  width: 450px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  padding: 0 15.5px 0 16.5px;
+  background: var(--c-surface);
+  border: 1px solid rgba(226, 225, 225, 0.6); /* 0.5px stroke in the design */
+  border-radius: 16px;
+  cursor: text;
+}
+
+.searchIcon {
+  color: var(--c-muted);
+}
+
+.searchInput {
+  flex: 1;
+  min-width: 0;
+  margin-left: 17.5px;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--c-text);
+}
+
+.searchInput::placeholder {
+  color: var(--c-placeholder);
+}
+
+.shortcut {
+  display: flex;
+  align-items: center;
+  color: var(--c-placeholder);
+}
+
+.kbdCtrl,
+.kbdCmd {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 24px;
+  background: #f3f3f3;
+  border: 1px solid rgba(226, 225, 225, 0.6); /* 0.5px stroke in the design */
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+.kbdCtrl {
+  width: 42px;
+}
+
+.kbdSlash {
+  margin: 0 4.33px 0 4px;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.kbdCmd {
+  width: 24px;
+}
+
+.kbdK {
+  margin-left: 8px;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+/* Right: notifications + user */
+.right {
+  position: absolute;
+  left: 1433.52px;
+  top: 0;
+  height: 50px;
+}
+
+.bell {
+  position: absolute;
+  left: 0;
+  top: 13.44px;
+  color: var(--c-muted);
+}
+
+.bellDot {
+  position: absolute;
+  left: 10.48px;
+  top: 2.56px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--c-red);
+  border: 1px solid #f3f3f3;
+}
+
+.divider {
+  position: absolute;
+  left: 43.48px;
+  top: 9px;
+  width: 1px;
+  height: 32px;
+  background: var(--c-border);
+}
+
+.user {
+  position: absolute;
+  left: 68.48px;
+  top: 0;
+  display: flex;
+  align-items: flex-start;
+}
+
+.avatar {
+  position: relative;
+  width: 32px;
+  height: 32px;
+  margin-top: 9px;
+  border-radius: 50%;
+  border: 1.5px solid var(--c-purple);
+  background: #0d4b37;
+  overflow: hidden;
+}
+
+.avatar img {
+  display: block;
+  width: 29px;
+  height: 29px;
+  object-fit: cover;
+}
+
+.userText {
+  display: flex;
+  flex-direction: column;
+  margin-left: 16px;
+  margin-top: 4.9px;
+}
+
+.userName {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: var(--c-text);
+  white-space: nowrap;
+}
+
+.userRole {
+  margin-top: 1.3px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 17px;
+  color: var(--c-muted);
+}

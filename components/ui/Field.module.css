@@ -1,0 +1,116 @@
+/* Shared look for inputs, selects and date ranges */
+.control {
+  display: flex;
+  align-items: center;
+  height: 45px;
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+  border-radius: 16px;
+  transition: border-color 0.12s ease, box-shadow 0.12s ease;
+}
+
+.control:focus-within,
+.control[aria-expanded='true'] {
+  border-color: #c7b2dd;
+  box-shadow: 0 0 0 3px rgba(113, 53, 173, 0.08);
+}
+
+.input {
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--c-text);
+}
+
+.input::placeholder,
+.placeholder {
+  color: var(--c-placeholder);
+}
+
+.value {
+  color: var(--c-text);
+}
+
+/* Date range: [Start Date → End Date 📅] */
+.dateRange {
+  width: 300px;
+  padding-left: 15px;
+}
+
+.dateStart {
+  width: 112.5px;
+}
+
+.dateArrow {
+  display: flex;
+  color: var(--c-muted);
+}
+
+.dateEnd {
+  width: 86.48px;
+  margin-left: 42.77px;
+}
+
+.dateIcon {
+  display: flex;
+  color: var(--c-muted);
+}
+
+/* Select */
+.selectRoot {
+  position: relative;
+}
+
+.select {
+  width: 100%;
+  justify-content: space-between;
+  padding: 0 18.82px 0 15px;
+  font-size: 14px;
+  line-height: 20px;
+  text-align: left;
+}
+
+.chevron {
+  display: flex;
+  color: var(--c-muted);
+  transition: transform 0.15s ease;
+}
+
+.chevron[data-open] {
+  transform: rotate(180deg);
+}
+
+.listbox {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  z-index: 30;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.option {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 8px;
+  text-align: left;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--c-text-2);
+}
+
+.option:hover,
+.option[aria-selected='true'] {
+  background: #f4effa;
+  color: var(--c-purple);
+}

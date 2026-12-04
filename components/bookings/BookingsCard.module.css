@@ -1,0 +1,40 @@
+.card {
+  height: 735px;
+  margin-top: 24px;
+  border-radius: 16px;
+  background: var(--c-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  height: 56px;
+  padding: 0 24px 0 1px;
+  border-bottom: 1px solid var(--c-border);
+}
+
+.headerRight {
+  display: flex;
+  align-items: center;
+  gap: 24.36px;
+  padding-top: 1px;
+}
+
+.total {
+  display: inline-flex;
+  align-items: center;
+  gap: 12.77px;
+  height: 32px;
+  padding: 0 11px;
+  border: 1px solid var(--c-border);
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: var(--c-text-2);
+}
+
+.totalLabel {
+  color: var(--c-muted);
+}

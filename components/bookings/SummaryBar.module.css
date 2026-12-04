@@ -1,0 +1,28 @@
+.bar {
+  display: flex;
+  align-items: center;
+  height: 46px;
+  margin-top: 32px;
+}
+
+.stats {
+  display: flex;
+  gap: 16px;
+}
+
+.currencies {
+  width: 182px;
+  margin-left: 40px;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-left: auto;
+}
+
+.calendar {
+  width: 52px;
+  height: 46px;
+}

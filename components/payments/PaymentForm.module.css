@@ -1,0 +1,330 @@
+/* ---------- Labels ---------- */
+.label {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: var(--c-text-2);
+}
+
+.required {
+  color: var(--c-red);
+}
+
+/* ---------- Party ---------- */
+.partyRow {
+  display: flex;
+  align-items: center;
+  gap: 24.5px;
+  margin-top: 1.9px;
+}
+
+.partySummary {
+  display: flex;
+  align-items: center;
+  height: 45px;
+  margin-top: 18.1px;
+  padding: 0 16px;
+  border-radius: 16px;
+  background: var(--c-bg);
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.partyName,
+.partyMeta {
+  display: flex;
+  align-items: center;
+  height: 24px;
+  padding: 0 8px;
+  color: var(--c-text-2);
+}
+
+.partyName {
+  padding-left: 0;
+  color: var(--c-text);
+}
+
+.partyName,
+.partyMeta:not(:last-child) {
+  border-right: 1px solid var(--c-border);
+}
+
+/* ---------- Cards ---------- */
+.card {
+  padding: 16.9px 15px 15px;
+  border: 1px solid var(--c-border);
+  border-radius: 16px;
+  background: var(--c-surface);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 9.1px;
+  border-bottom: 1px solid var(--c-border);
+}
+
+.cardTitle {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: var(--c-text);
+}
+
+.checkLabel {
+  margin-left: 12px;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--c-text-2);
+}
+
+.checkLg > span:first-of-type {
+  width: 20px;
+  height: 20px;
+}
+
+/* ---------- Fields ---------- */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4.1px;
+  margin-top: 15.9px;
+}
+
+.bareInput {
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--c-text);
+}
+
+.bareInput::placeholder {
+  color: var(--c-placeholder);
+}
+
+.textInput,
+.amountInput {
+  display: flex;
+  align-items: center;
+  height: 40px;
+  border: 1px solid var(--c-border);
+  border-radius: 16px;
+  background: var(--c-surface);
+  transition: border-color 0.12s ease, box-shadow 0.12s ease;
+}
+
+.textInput:focus-within,
+.amountInput:focus-within {
+  border-color: #c7b2dd;
+  box-shadow: 0 0 0 3px rgba(113, 53, 173, 0.08);
+}
+
+.textInput {
+  padding: 0 16.75px 0 15px;
+}
+
+.inputIcon {
+  color: var(--c-muted);
+}
+
+.amountRow {
+  display: flex;
+  gap: 16px;
+}
+
+.amountInput {
+  width: 250px;
+  padding-left: 18px;
+}
+
+.currency {
+  display: flex;
+  align-items: center;
+  height: 24px;
+  padding-right: 11.1px;
+  margin-right: 8px;
+  border-right: 1px solid var(--c-border);
+}
+
+.currencySelect {
+  width: 22px;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  appearance: none;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--c-text);
+  cursor: pointer;
+}
+
+.currencyChevron {
+  margin-left: 11.09px;
+  color: var(--c-muted);
+  pointer-events: none;
+}
+
+.notesButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 40px;
+  border: 1px solid var(--c-border);
+  border-radius: 8px;
+  color: #ff9500;
+}
+
+.notesButton:hover {
+  background: #fffaf2;
+}
+
+/* ---------- Payment type pills ---------- */
+.pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 4px;
+}
+
+.pill {
+  height: 36px;
+  padding: 0 15.3px 0 15px;
+  border: 1px solid transparent;
+  border-radius: 18px;
+  background: var(--c-bg);
+  transition: background 0.12s ease, border-color 0.12s ease;
+}
+
+.pillLabel {
+  margin-left: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: var(--c-text-2);
+}
+
+.pill:has(input:checked) {
+  background: rgba(76, 166, 64, 0.1);
+  border-color: #abf8a1;
+}
+
+.pill:has(input:checked) .pillLabel {
+  color: #3b8132;
+}
+
+/* ---------- Attach files ---------- */
+.attach {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.attachButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 10.15px;
+  width: 122px;
+  height: 30px;
+  padding-left: 13.15px;
+  border: 1px solid var(--c-purple);
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 17px;
+  color: var(--c-purple);
+}
+
+.attachButton:hover {
+  background: #f7f3fb;
+}
+
+.fileList {
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--c-text-2);
+}
+
+.hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 7.5px;
+  margin-top: 9.78px;
+  padding-left: 1.5px;
+  font-family: var(--font-roboto, 'Roboto'), sans-serif;
+  font-size: 14px;
+  line-height: 16px;
+  color: var(--c-muted);
+}
+
+/* ---------- Notes ---------- */
+.notes {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 94px;
+  border: 1px solid var(--c-border);
+  border-radius: 16px;
+}
+
+.notesToolbar {
+  display: flex;
+  gap: 40.5px;
+  margin: 0 15px;
+  padding: 12.9px 0 9.1px 8px;
+  border-bottom: 1px solid var(--c-border);
+}
+
+.notesTool {
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--c-text-2);
+}
+
+.notesTool[aria-pressed='true'] {
+  color: var(--c-purple);
+}
+
+.notesArea {
+  flex: 1;
+  padding: 13.9px 15px 0;
+  border: 0;
+  outline: 0;
+  resize: none;
+  background: transparent;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--c-text);
+}
+
+.notesArea::placeholder {
+  color: var(--c-placeholder);
+}
+
+.notesArea[data-bold] {
+  font-weight: 600;
+}
+
+.notesArea[data-italic] {
+  font-style: italic;
+}
+
+.notesArea[data-underline] {
+  text-decoration: underline;
+}
+
+.resize {
+  position: absolute;
+  right: 7.58px;
+  bottom: 7.58px;
+  color: var(--c-muted);
+  pointer-events: none;
+}

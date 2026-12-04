@@ -1,0 +1,68 @@
+.split {
+  display: flex;
+  width: 169px;
+  height: 45px;
+  border: 1px solid var(--c-border);
+  border-radius: 16px;
+  background: var(--c-surface);
+  overflow: hidden;
+}
+
+.splitMain {
+  width: 124px;
+  padding-left: 15.13px;
+  border-right: 1px solid var(--c-border);
+  text-align: left;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: var(--c-text-2);
+}
+
+.splitToggle {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  color: var(--c-muted);
+}
+
+.splitMain:hover,
+.splitToggle:hover {
+  background: #fafafa;
+}
+
+.selectionButtons {
+  display: flex;
+  gap: 8px;
+}
+
+.selectionButton {
+  justify-content: flex-start;
+  padding: 0 0 0 15.4px;
+}
+
+.cancel {
+  width: 83px;
+}
+
+.selectAll {
+  width: 96px;
+}
+
+.deselectAll {
+  width: 114px;
+}
+
+.dots {
+  width: 51.41px;
+  height: 46px;
+  gap: 3px;
+}
+
+.dots i {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: var(--c-text-2);
+}
