@@ -111,7 +111,7 @@ export function BookingsTable({
               )}
             </th>
             <HeaderCell>
-              Lead Pax<ArrowsRightLeftIcon className={styles.thIcon} />
+              Lead Pax<ArrowsRightLeftIcon className={styles.thIcon} style={{ marginLeft: 9.16 }} />
             </HeaderCell>
             <HeaderCell shift={-0.2}>
               <InfoCircleIcon className={styles.thIconLeft} />
@@ -121,9 +121,9 @@ export function BookingsTable({
             <HeaderCell shift={-1.2}>
               Service<FilterIcon className={styles.thIcon} />
             </HeaderCell>
-            <HeaderCell shift={selectable ? -1 : -1.6}>
-              Payment Status<ArrowsRightLeftIcon className={styles.thIcon} />
-              {!selectable && <FilterIcon className={styles.thIcon} />}
+            <HeaderCell shift={selectable ? 0 : -1.6}>
+              Payment Status<ArrowsRightLeftIcon className={styles.thIcon} style={{ marginLeft: 8.83 }} />
+              {!selectable && <FilterIcon className={styles.thIcon} style={{ marginLeft: 11.72 }} />}
             </HeaderCell>
             <HeaderCell shift={-1.49}>
               Amount<SortIcon gap={9.46} />

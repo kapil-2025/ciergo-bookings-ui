@@ -35,7 +35,7 @@
   display: flex;
   align-items: center;
   height: 24px;
-  padding: 0 8px;
+  padding: 0 7.5px 0 8px;
   color: var(--c-text-2);
 }
 

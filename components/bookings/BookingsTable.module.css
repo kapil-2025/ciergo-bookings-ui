@@ -109,7 +109,7 @@
 }
 
 .selectCell {
-  display: inline-flex;
+  display: flex;
   align-items: center;
   gap: 12px;
 }
@@ -136,6 +136,7 @@
 .serviceIcon {
   display: flex;
   margin-top: 2.2px;
+  transform: translateX(0.42px); /* optical alignment with the design */
   align-items: center;
   height: 15px;
   color: var(--c-purple);
@@ -194,6 +195,14 @@
   color: var(--c-purple);
 }
 
+.voucherMain svg {
+  transform: translate(-0.45px, 0.5px);
+}
+
+.voucherMore svg {
+  transform: translate(0.55px, 0.5px);
+}
+
 .voucherMore {
   width: 36px;
   color: var(--c-muted);
@@ -223,6 +232,7 @@
 
 .plusIcon {
   color: var(--c-placeholder);
+  transform: translateY(0.5px);
 }
 
 .taskBadge {
@@ -236,7 +246,7 @@
   justify-content: center;
   border-radius: 50%;
   background: var(--c-surface);
-  border: 0.5px solid var(--c-border);
+  border: 1px solid rgba(226, 225, 225, 0.6); /* 0.5px stroke in the design */
   box-shadow: var(--shadow-card);
   font-size: 10px;
   font-weight: 600;
